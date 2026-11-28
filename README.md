@@ -1,6 +1,6 @@
 # Laravel Cache Failover
 
-A small CLI demo that reads a fictional item through Redis, falls back to Laravel's database cache when Redis fails, and invalidates both stores by advancing a database-backed revision.
+A Laravel CLI demo that reads items through Redis and switches to a SQLite-backed cache when Redis is unavailable. It uses an item revision to keep reads current after updates, including when Redis recovers with an older entry still present.
 
 ## Features
 
